@@ -2,8 +2,16 @@
 # This .gitignore file was automatically created by Microsoft(R) Visual Studio.
 ################################################################################
 
-/S6SY761Touch/ARM64/Debug/S6SY761Touch.tlog
-/S6SY761Touch/ARM64/Debug
-/.vs/S6SY761Touch/FileContentIndex
-/.vs/S6SY761Touch/v16
+/FTS1BA90ATouch/ARM64/Debug/FTS1BA90ATouch.tlog
+/FTS1BA90ATouch/ARM64/Debug
+/.vs/FTS1BA90ATouch/FileContentIndex
+/.vs/FTS1BA90ATouch/v16
 /ARM64/Debug
+
+.vs/
+**/ARM64/
+**/ARM/
+**/x64/
+**/Debug/
+**/Release/
+*.vcxproj.user

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -36,13 +36,17 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Device.c" />
+    <ClCompile Include="Power.c" />
+    <ClCompile Include="PowerSequence.c" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="common.h" />
     <ClInclude Include="Device.h" />
+    <ClInclude Include="Protocol.h" />
+    <ClInclude Include="PowerSequence.h" />
   </ItemGroup>
   <ItemGroup>
-    <Inf Include="S6SY761Touch.inf" />
+    <Inf Include="FTS1BA90ATouch.inf" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <ProjectGuid>{F8F07136-FE9F-4704-880D-D09BAB92B52E}</ProjectGuid>
@@ -51,8 +55,8 @@
     <MinimumVisualStudioVersion>12.0</MinimumVisualStudioVersion>
     <Configuration>Debug</Configuration>
     <Platform Condition="'$(Platform)' == ''">Win32</Platform>
-    <RootNamespace>S6SY761Touch</RootNamespace>
-    <ProjectName>S6SY761Touch</ProjectName>
+    <RootNamespace>FTS1BA90ATouch</RootNamespace>
+    <ProjectName>FTS1BA90ATouch</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
@@ -189,7 +193,7 @@
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
     <ClCompile>
       <WppEnabled>false</WppEnabled>
-      <TreatWarningAsError>false</TreatWarningAsError>
+      <TreatWarningAsError>true</TreatWarningAsError>
     </ClCompile>
   </ItemDefinitionGroup>
   <ItemGroup>
@@ -197,6 +201,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="..\README.md" />
+    <None Include="..\ACPISample\Touchscreen.asl" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
